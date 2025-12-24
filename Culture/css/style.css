@@ -1,0 +1,766 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1170px;
+    margin: 0 auto;
+    padding-left: 15px;
+    padding-right: 15px;
+
+}
+
+a {
+    font-family: 'raleway';
+    font-weight: 600;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'raleway';
+    font-weight: 600;
+}
+
+p {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+}
+
+.img-responsive {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+
+
+/*header*/
+
+header {
+    background-color: red;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 200px;
+    position: relative;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: overlay;
+    color: #fff;
+}
+
+.video {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+#video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+nav {
+    position: fixed;
+    z-index: 99;
+    width: 100%;
+    padding: 30px 0;
+    transition: all 0.5s ease;
+}
+
+.nav-fixed {
+    background-color: #fff;
+    padding: 10px 0;
+    box-shadow: 2px 2px 10px #bbb;
+}
+
+.nav-fixed h2 {
+    color: #ff7702 ;
+}
+
+.nav-fixed .nav ul a {
+    color: #138808;
+}
+
+.menu-par {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav ul li {
+    display: inline-block;
+}
+
+.nav ul a {
+    color: #fff;
+    padding: 10px;
+    position: relative;
+}
+
+.nav ul a:before {
+    content: "s";
+    background-color: #ff7702;
+    position: absolute;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    font-size: 0px;
+    left: 10px;
+    transition: all 0.5s ease;
+}
+
+ .nav ul a:hover:before {
+    width: 74%;
+} 
+
+.home_header_info h1 {
+    font-size: 45px;
+    padding: 20px 0px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.logo-par h2 {
+    color: #fff;
+    font-size: 40px;
+}
+
+.home_header_info p {
+    font-size: 15px;
+    line-height: 30px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.home_header_info a {
+    background-color: #fff;
+    color: #138808;
+    text-decoration: none;
+    padding: 17px 45px;
+    margin-top: 25px;
+    display: inline-block;
+    font-size: 14px;
+    position: relative;
+    overflow: hidden;
+}
+
+.home_header_info a:hover {
+    color: #fff;
+}
+
+.home_header_info a:after {
+    content: "Read More";
+    background-color: #138808;
+    width: 0%;
+    font-size: 15px;
+    height: 100%;
+    line-height: 50px;
+    color: #fff;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: all 0.5s ease;
+    right: 0;
+}
+
+.home_header_info a:hover:after {
+    width: 100%;
+}
+
+.toggle-btn {
+    display: none;
+    color: #fff;
+}
+
+/*welcome Sec Css*/
+
+section#welcome_Sec {
+    text-align: center;
+    padding: 80px 0px;
+}
+
+section#welcome_Sec h2 {
+    color: #343a40;
+    font-size: 42px;
+    font-weight: 600;
+    padding-bottom: 12px;
+}
+
+section#welcome_Sec p {
+    font-size: 17px;
+    color: #777;
+    font-weight: 400;
+    line-height: 30px;
+}
+
+
+/*holyday-fiji*/
+
+.card {
+  --card-gradient: rgba(0, 0, 0, 0.8);
+  --card-gradient: #5e9ad9, #e271ad;
+  --card-blend-mode: overlay;
+  background-color: #fff;
+  border-radius: 0.5rem;
+  box-shadow: 0.05rem 0.1rem 0.3rem -0.03rem rgba(0, 0, 0, 0.45);
+  padding-bottom: 1rem;
+  background-image: linear-gradient(var(--card-gradient), white max(9.5rem, 27vh));
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.card img {
+  border-radius: 0.5rem 0.5rem 0 0;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  max-height: max(10rem, 30vh);
+  aspect-ratio: 4/3;
+  mix-blend-mode: var(--card-blend-mode);
+}
+.card img ~ * {
+  margin-left: 1rem;
+  margin-right: 1rem;
+}
+.card > :last-child {
+  margin-bottom: 0;
+}
+.card:hover, .card:focus-within {
+  --card-gradient: #24a9d5 max(8.5rem, 20vh);
+}
+
+/* Additional demo display styles */
+#fiji-holyday {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 1rem;
+  line-height: 1.5;
+  font-family: -apple-system, BlinkMacSystemFont, avenir next, avenir, helvetica neue, helvetica, Ubuntu, roboto, noto, segoe ui, arial, sans-serif;
+  color: #444;
+  background-color: #e1faf1;
+  box-sizing: border-box;
+    
+}
+
+.card h3 {
+  margin-top: 1rem;
+  font-size: 1.25rem;
+}
+
+.card a {
+  color: inherit;
+}
+
+.card-wrapper {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(30ch, 1fr));
+  grid-gap: 1.5rem;
+  max-width: 100vw;
+  width: 120ch;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+
+.blog-img {
+    position: relative;
+}
+
+
+
+
+/*footer*/
+
+footer {
+    border-top: 3px solid #00a8c5;
+}
+
+
+.footer-1 h2 {
+    color: #138808;
+    font-size: 30px;
+}
+
+.fot-info h3 {
+    color: #333;
+    font-size: 25px;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+.fot-info ul {
+    list-style: none;
+}
+
+.fot-info ul li a {
+    color: #333;
+    text-decoration: none;
+    padding: 5px 0px;
+    display: inline-block;
+    transition: all 0.6s ease;
+}
+
+.fot-info ul li a:hover {
+    padding-left: 5px;
+}
+
+.copyright {
+    text-align: center;
+    background-color: #ff7708;
+    color: #fff;
+    padding: 14px 0px;
+    margin: 50px 0px 0px 0px;
+}
+
+.footer-par {
+    display: flex;
+    justify-content: space-between;
+    margin: 50px 0px 0px;
+}
+
+
+
+
+
+
+@media screen and (max-width:768px) {
+    .nav {
+        position: fixed;
+        background-color: #000;
+        width: 100%;
+        height: 100vh;
+        width: 100%;
+        top: 0;
+        left: -100%;
+        transition: all 0.5s ease;
+    }
+
+    .nav-active {
+        left: 0;
+    }
+
+    .toggle-btn i.nav-active:before {
+        content: "\f00d";
+    }
+
+    .nav ul li {
+        display: block;
+        text-align: center;
+        margin-top: 30px;
+    }
+
+    .nav ul {
+        margin-top: 100px;
+    }
+
+    .toggle-btn {
+        display: block;
+        z-index: 1;
+    }
+
+    .home_header_info h1 {
+        font-size: 20px;
+        line-height: 30px;
+    }
+
+    .home_header_info p {
+        font-size: 14px;
+        line-height: 30px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    section#welcome_Sec h2 {
+        font-size: 21px;
+    }
+
+    section#welcome_Sec p {
+        font-size: 14px;
+        color: #777;
+        font-weight: 400;
+        line-height: 26px;
+    }
+
+    .slides {
+        flex-direction: column;
+    }
+
+    .slide_1 {
+        width: 90%;
+        min-width: 90%;
+        height: 240px;
+        margin: 20px 15px;
+    }
+
+    section#welcome_Sec {
+        text-align: center;
+        padding: 50px 0px 20px;
+    }
+
+    header {
+        padding: 0 40px;
+    }
+
+    section#welcome_Sec h2 {
+        font-size: 18px;
+    }
+
+    section#slides_parent {
+        padding-bottom: 50px;
+    }
+
+    .slide_info {
+        bottom: 21px;
+        transform: rotate(0deg);
+        left: 20px;
+        font-size: 19px;
+    }
+
+    .explore-content-par {
+        flex-direction: column;
+    }
+
+    .explore-info h3 {
+        font-size: 50px;
+        margin-bottom: 50px;
+        text-align: center;
+    }
+
+    #clockdiv {
+        font-size: 18px;
+    }
+
+    .smalltext {
+        padding-top: 5px;
+        font-size: 12px;
+    }
+
+    #clockdiv > div {
+        margin-right: 14px;
+    }
+
+    .counter-form {
+        flex: 1;
+        margin-top: 40px;
+    }
+
+    #explore-fiji {
+        padding: 50px 0;
+    }
+
+    section#gallery {
+        margin: 30px 0px;
+    }
+
+    .filter-button {
+        font-size: 15px;
+        margin-bottom: 30px;
+        margin: 20px 0px;
+        cursor: pointer;
+        transition: all 0.5s ease;
+    }
+
+    #fiji-holyday {
+        padding: 50px 0px;
+    }
+
+    #blog {
+        padding: 50px 0;
+    }
+
+    section#fiji-holyday h3 {
+        font-size: 28px;
+    }
+
+    .owl-carousel.owl-theme.owl-loaded.owl-drag {
+        margin-top: 20px;
+    }
+
+    #blog h3 {
+        font-size: 30px;
+    }
+
+    div#blog-par {
+        flex-direction: column;
+    }
+
+    div#blog-par {
+        margin-top: 0px !important;
+    }
+
+    .blog-info h4 {
+        font-size: 17px;
+    }
+
+    div#blog-par {
+        display: flex;
+        margin-top: 30px;
+    }
+
+    .blog-content {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    .footer-par {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .explore-info {
+        margin: 0 auto;
+    }
+
+}
+
+@media screen and (max-width:950px) {}
+
+
+
+/* Wrapper */
+.city-wrapper {
+    width: 90%;
+    margin: auto;
+    padding: 40px 0;
+}
+
+.city-heading {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #2c2c2c;
+}
+
+/* GRID SYSTEM */
+.city-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* CARD BOX */
+.city-box {
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+    overflow: hidden;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.4);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.city-box:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.2);
+}
+
+/* MEDIA */
+.city-media img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* CONTENT */
+.city-info {
+    text-align: center;
+    padding: 15px;
+}
+
+.city-info h3 {
+    margin: 10px 0 5px;
+    font-size: 20px;
+}
+
+.city-info p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* RESPONSIVE TABLET */
+@media(max-width: 992px) {
+    .city-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* RESPONSIVE MOBILE */
+@media(max-width: 576px) {
+    .city-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .city-media img {
+        height: 170px;
+    }
+}
+#search {
+    padding: 8px 12px;
+    width: 250px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+}
+
+
+
+
+
+ 
+
+
+    .video-box {
+    width: 250px;
+    margin: 10px;
+}
+
+.video-content {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.video-content img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+.video-title {
+    text-align: center;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+
+        /* --- Footer Styles --- */
+
+        /* 1. Base Styles (Mobile-First) */
+        footer {
+            background-color: #3e2723; /* Dark brown */
+            color: #d7ccc8; /* Light beige for text */
+            padding: 40px 20px 20px;
+            margin-top: auto; /* Pushes footer to the bottom */
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column; /* Stack sections vertically on mobile */
+            gap: 40px; /* Space between stacked sections */
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-section h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.5rem;
+            color: #ffab91; /* Terracotta accent color */
+            margin-top: 0;
+            border-bottom: 2px solid #5d4037;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .footer-section p,
+        .footer-section ul {
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .footer-section ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-section ul li a {
+            color: #d7ccc8;
+            text-decoration: none;
+            transition: color 0.3s ease, padding-left 0.3s ease;
+            display: inline-block;
+        }
+
+        .footer-section ul li a:hover {
+            color: #ffab91; /* Highlight on hover */
+            padding-left: 10px; /* Subtle slide-in effect */
+        }
+
+        /* Newsletter Form Styling */
+        .newsletter-form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .newsletter-form input {
+            padding: 12px;
+            border: 1px solid #5d4037;
+            background-color: #d7ccc8;
+            border-radius: 4px;
+            font-family: 'Lato', sans-serif;
+        }
+        .newsletter-form button {
+            padding: 12px 20px;
+            background-color: #ffab91;
+            color: #3e2723;
+            border: none;
+            border-radius: 4px;
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .newsletter-form button:hover {
+            background-color: #ffccbc; /* Lighter on hover */
+        }
+
+        /* Footer Bottom Bar */
+        .footer-bottom {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #5d4037;
+            font-size: 0.8rem;
+        }
+
+        /* 2. Media Query for Tablets and Desktops (768px and up) */
+        @media (min-width: 768px) {
+            .footer-content {
+                flex-direction: row; /* Align sections in a row */
+                justify-content: space-between; /* Distribute space evenly */
+                flex-wrap: wrap; /* Allow wrapping if needed */
+            }
+
+            .footer-section {
+                flex-basis: 30%; /* Each section takes up about 30% of the width */
+                min-width: 250px; /* Prevent sections from becoming too narrow */
+            }
+        }
